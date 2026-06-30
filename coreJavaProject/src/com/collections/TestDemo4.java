@@ -15,13 +15,7 @@ public class TestDemo4 {
 		ll.add(5);
 		ll.add(7);
 		
-		for(int i = ll.getFirst();i<=ll.getLast();i++) {
-			if(ll.contains(i)){
-				continue;
-			}else {
-				System.out.println(i);
-			}
-		}
+	
 
 	}
 

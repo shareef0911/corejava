@@ -1,11 +1,10 @@
 package projects.libraryManagementSystem;
-
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Map.Entry;
 import java.util.Set;
 
-public class Library {
+public class Library implements LibraryMethods{
 	
 	Map <Integer,Book> books = new LinkedHashMap<>();
 	
@@ -44,6 +43,14 @@ public class Library {
 		for(Entry<Integer,Book> en : entries) {
 			System.out.println("Book ID : "+en.getKey() + " | Book Details : "+en.getValue());
 		}
+	}
+	public void searchBook(Integer bookId) {
+	    if (books.containsKey(bookId)) {
+	        System.out.println("Book ID : " + bookId +
+	                           " | Book Details : " + books.get(bookId));
+	    } else {
+	        System.out.println("Book Not Found");
+	    }
 	}
 
 }

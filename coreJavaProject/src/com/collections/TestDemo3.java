@@ -12,11 +12,7 @@ public class TestDemo3 {
 		ll.add(2);
 		ll.add(1);
 		
-		if(ll.equals(ll.reversed())) {
-			System.out.println("Palindrome");
-		}else {
-			System.out.println("Not a Palindrome");
-		}
+
 	}
 
 }

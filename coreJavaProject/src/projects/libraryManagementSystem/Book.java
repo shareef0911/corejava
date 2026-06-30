@@ -6,6 +6,7 @@ public class Book {
 	private int bookId;
 	private String bookTitle;
 	private String bookAuthor;
+	private int capacity;
 	public int getBookId() {
 		return bookId;
 	}
