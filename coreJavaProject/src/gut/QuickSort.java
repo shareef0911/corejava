@@ -5,7 +5,7 @@ import java.util.Arrays;
 public class QuickSort {
 
 	public static void main(String[] args) {
-		int[] arr = {10,7,8,9,1,5};
+		int[] arr = {7,4,8,2,5,1,7};
 		
 		quickSort(arr,0,arr.length-1);
 		System.out.println("After Sorting");
@@ -30,10 +30,10 @@ public class QuickSort {
 		int end = high;
 		
 		while(start<end) {
-			while(start<end && arr[start]<pivot) {
+			while(arr[start]<=pivot) {
 				start++;
 			}
-			while(arr[end]>pivot) {
+			while(arr[end]>=pivot) {
 				end--;
 			}
 			if(start<end) {
